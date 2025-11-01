@@ -35,11 +35,11 @@ body {
     --radius: 0.5rem;
   }
   .dark {
-    --background: 20 5% 8%;
+    --background: 340 50% 15%;
     --foreground: 50 20% 97%;
-    --card: 20 5% 12%;
+    --card: 340 50% 18%;
     --card-foreground: 50 20% 97%;
-    --popover: 20 5% 12%;
+    --popover: 340 50% 18%;
     --popover-foreground: 50 20% 97%;
     --primary: 50 70% 50%;
     --primary-foreground: 20 10% 10%;
@@ -51,8 +51,8 @@ body {
     --accent-foreground: 0 0% 100%;
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 0 0% 98%;
-    --border: 20 5% 20%;
-    --input: 20 5% 20%;
+    --border: 340 50% 25%;
+    --input: 340 50% 25%;
     --ring: 50 70% 50%;
     --chart-1: 220 70% 50%;
     --chart-2: 160 60% 45%;
