@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useMemo, useEffect } from 'react';
+import { useState, useMemo, useEffect, Fragment } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import * as z from 'zod';
@@ -290,15 +290,14 @@ export default function PlannerView({ prompt, tasks, setTasks, onBack }: Planner
           <CardContent>
              <div className="space-y-2">
                 {tasks.map((task, index) => (
-                  <>
-                  <TaskItem
-                    key={task.id}
-                    task={task}
-                    onToggle={toggleTask}
-                    onDelete={deleteTask}
-                  />
-                  {index < tasks.length -1 && <Separator/>}
-                  </>
+                  <Fragment key={task.id}>
+                    <TaskItem
+                      task={task}
+                      onToggle={toggleTask}
+                      onDelete={deleteTask}
+                    />
+                    {index < tasks.length -1 && <Separator/>}
+                  </Fragment>
                 ))}
             </div>
             <div className="mt-6 flex justify-end">
