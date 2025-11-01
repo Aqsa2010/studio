@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useMemo, useEffect, Fragment } from 'react';
+import { useState, useMemo, Fragment } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import * as z from 'zod';
@@ -39,10 +39,11 @@ import {
 } from '@/components/ui/select';
 import { Textarea } from '@/components/ui/textarea';
 import { useToast } from '@/hooks/use-toast';
-import { priorities, Prompt, Task } from '@/lib/types';
+import { Prompt, Task } from '@/lib/types';
 import TaskItem from './task-item';
 import { ArrowLeft, BrainCircuit, Lightbulb, Loader2 } from 'lucide-react';
 import { Separator } from '../ui/separator';
+import { Label } from '../ui/label';
 
 const formSchema = z.object({
   name: z.string().min(3, 'Task name must be at least 3 characters.'),
